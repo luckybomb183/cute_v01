@@ -303,6 +303,7 @@ Flow: read that file once -> apply all required copy/UI edits in top-to-bottom o
 
 If exactly one Mode A condition fails, start in Mode A plus mandatory sibling/wiring check.
 Switch to Mode B immediately if that check reveals an explicit second required file.
+
 ## File targeting rules
 
 - Named files are high-priority to inspect, not automatic edits.
